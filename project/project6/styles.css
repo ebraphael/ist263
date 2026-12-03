@@ -1,0 +1,237 @@
+/* linen #F5F0EA */
+/* silver #AEB8BA */
+/* ink black #03191E */
+/* dark amaranth #6E0D25 */
+
+/* NAV */
+nav {
+    background-color: #10272B;
+    padding: 20px;
+    margin-bottom: 0;
+    color: #F5F0EA;
+    text-align: center;
+}
+
+nav a {
+    color: #F5F0EA;
+    text-decoration: none;
+    font-family: "gotti-variable", sans-serif;
+    font-variation-settings: "wght" 300;
+    padding: 20px;
+    font-size: large;
+}
+
+nav a:hover {
+    color: #D9F7FA;
+}
+
+.sitebanner {
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    border-bottom: 4px solid #6E0D25;
+
+}
+
+body {
+    background-color: #F5F0EA;
+    color: #10272B;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    font-weight: bolder;
+    font-size: 3em;
+}
+
+h1, h2, h3 {
+    font-family: "gotti-variable",sans-serif;
+    font-variation-settings: 'wght' 750;
+    text-transform: uppercase;
+    color: #10272B;
+}
+
+h3 {
+    color: #6E0D25;
+}
+
+footer h3 {
+    color: #F5F0EA;
+}
+
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+figure figcaption {
+    font-size: 0.5em;
+}
+
+.metalheader {
+    color: #10272B;
+    margin-top: 0px;
+}
+
+.overview {
+    display: flex ;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.history {
+    display: flex ;
+    padding: 40px;
+    margin: 50px;
+    flex-wrap: wrap
+}
+
+.metalsmithing {
+    padding-right: 40px;
+    flex: 1;
+}
+
+.metalsmithinglist {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.jewelrydesign {
+    flex: 1;
+}
+
+.earringsfigure {
+    flex: 1;
+}
+
+.earringsfigure figure {
+    margin: 0;
+    text-align: center;
+}
+
+.earringsfigure img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    padding: 10px;
+}
+
+.braceletfigure {
+    flex: 1;
+}
+
+.braceletfigure figure {
+    margin: 0;
+    text-align: left;
+}
+
+.braceletfigure img {
+    display: block;
+    margin: 0;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    padding-bottom: 10px;
+}
+
+.historycard {
+    padding: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color: #FBF8F4;
+    flex: 1;
+    border-radius: 12px;
+    border: 3px solid #AEB8BA;
+}
+
+.historycard:hover {
+    background-color: #F5F0EA;
+}
+
+.historycard h3, .historycard p {
+    color: #10272B;
+}
+
+.historyimg {
+    display: block;
+    width: 100%;
+    max-width: 2000px;
+    align-content: center;
+    border-bottom: 4px solid #6E0D25;
+
+}
+
+footer {
+    background-color: #10272B;
+    color: #D9F7FA;
+    padding: 20px;
+    padding-bottom: 50px;
+}
+
+footer a {
+    color: #D9F7FA;
+    text-decoration: none;
+}
+
+.sitefootsplit {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footerlinks, .footeraddress {
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.sitefootsplit p {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media only screen and (max-width: 800px) {
+        .historycard {
+            margin-bottom: 10px;
+            flex: 1;                
+            padding: 20px;
+            
+        }
+        .history {
+            padding: 10px;
+            margin: 20px 0;
+            justify-content: center;
+        }
+        .metalheader {
+            font-size: 0.9em;
+        }
+        .navlinks {
+            display: none;
+        }
+        .mobilelinks {
+            padding: 20px;
+        }
+        .mobilelinks a {
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        .sitefootsplit {
+            align-items: center;
+            text-align: center;
+            gap: 40px;
+        }
+        .sitefootsplit div {
+            margin: 0 auto;
+            text-align: center;
+        }
+        }
+
+@media only screen and (min-width: 800px) {
+    .mobilelinks {
+        display: none;
+    }
+}
