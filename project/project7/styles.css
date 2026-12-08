@@ -3,7 +3,7 @@
 /* ink black #03191E */
 /* dark amaranth #6E0D25 */
 
-/* SKIP TO CONTENT BUTTON */
+/* SKIP TO CONTENT BUTTON : adapted from class */
 
 .skip {
     background-color: #D9F7FA;
@@ -265,6 +265,10 @@ img {
 
 .materials-images img {
     width: 100%;
+    height: auto;
+
+    /* researched that this was another good way to make images scalable and the image boxes the same size */
+    /* https://www.w3schools.com/cssref/css_pr_aspect-ratio.php */
     aspect-ratio: 4 / 3;
     object-fit: cover;
     display: block;
@@ -273,8 +277,12 @@ img {
 .materials-right img {
     max-width: 100%;
     height: auto;
+
+    /* researched that this was another good way to make images scalable and the image boxes the same size */
+    /* https://www.w3schools.com/cssref/css_pr_aspect-ratio.php */
     aspect-ratio: 16 / 9;
     object-fit: cover;
+
     display: block;
 }
 
@@ -333,12 +341,12 @@ figure figcaption {
 }
 
 .pillsworth-desc {
-    flex: 2 1 400px;
+    flex: 2 1 400px; /* borrowed from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex */
     margin-right: 30px;
 }
 
 .pillsworth-instagram {
-    flex: 1 1 326px;
+    flex: 1 1 326px; /* borrowed from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex */
     min-width: 0;
 }
 
