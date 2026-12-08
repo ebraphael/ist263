@@ -270,10 +270,15 @@ img {
 }
 
 .materials-right img {
-    width: 100%;
+    max-width: 100%;
+    height: auto;
     aspect-ratio: 16 / 9;
     object-fit: cover;
     display: block;
+}
+
+.materials-right figcaption {
+    text-align: left;
 }
 
 figure figcaption {
