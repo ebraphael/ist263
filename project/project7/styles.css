@@ -75,7 +75,7 @@ h1 {
 
 h1, h2, h3 {
     font-family: "gotti-variable",sans-serif;
-    font-variation-settings: 'wght' 750;
+    font-weight: 800;
     text-transform: uppercase;
     color: #10272B;
 }
