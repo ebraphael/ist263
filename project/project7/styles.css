@@ -299,6 +299,10 @@ figure figcaption {
     padding: 30px 40px 40px;
 }
 
+.materials-main h2 {
+    color: #6E0D25;
+}
+
 .metals-properties {
     display: flex;
     flex-wrap: wrap;
